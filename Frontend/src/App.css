@@ -1,0 +1,12 @@
+.App{
+  min-height: 100vh;
+  display: flex;
+  background-image: url(./background.jpg);
+  background-position: center;
+  background-size: cover;
+  color: black;
+}
+
+i:hover{
+  color: white
+}
